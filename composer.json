@@ -3,9 +3,11 @@
     "description": "API do oprogramowania XPON",
     "type": "library",
     "license": "MIT",
+    "keywords": ["xpon", "huawei", "php", "api", "telecommunication"],
+    "homepage": "https://github.com/xsme/php-api-xpon",
     "autoload": {
         "psr-4": {
-            "xsme\\Metroport\\": "src/"
+            "xsme\\XponApi\\": "src/"
         }
     },
     "authors": [
