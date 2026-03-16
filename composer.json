@@ -1,0 +1,21 @@
+{
+    "name": "xsme/php-api-xpon",
+    "description": "API do oprogramowania XPON",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "xsme\\Metroport\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sebastian Rzeszutek",
+            "email": "sebastian.rzeszutek@itmotion.pl"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=7.3"
+    }
+}
